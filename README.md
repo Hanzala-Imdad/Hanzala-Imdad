@@ -1,14 +1,14 @@
 <!--
   Hanzala Imdad | GitHub Profile
-  Focus: .NET, C#, ASP.NET Core, SQL Server
+  Focus: C#, .NET, ASP.NET Core, SQL Server
 -->
 
 <div align="center">
 
 # Hanzala Imdad
-### .NET Software Engineer 
+### Final-year BS Computer Science Student | Aspiring .NET Software Engineer
 
-**Turning ideas into reliable, scalable software.**
+**Building practical software with C# and the .NET ecosystem.**
 
 [![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
@@ -22,12 +22,13 @@
 
 ## About
 
-I'm a final-year **BS Computer Science** student focused on building practical software with **C# and the .NET ecosystem**. I enjoy turning requirements into maintainable applications, learning sound engineering practices, and improving solutions through testing and thoughtful design.
+I'm a final-year **BS Computer Science** student focused on backend and application development with **C#, .NET, and ASP.NET Core**. I enjoy translating requirements into maintainable software, understanding the engineering decisions behind a solution, and improving code through testing and continuous learning.
 
-- **Core focus:** C#, .NET, ASP.NET Core, SQL Server
-- **Currently building:** HallOS — a wedding venue management platform
-- **Exploring:** Cloud computing, AI, software architecture, and scalable systems
-- **Interested in:** .NET engineering opportunities and meaningful collaborations
+- **Primary stack:** C#, .NET, ASP.NET Core, SQL Server
+- **Current focus:** Backend development, RESTful API design, and software architecture
+- **Flagship project:** HallOS — a wedding venue management platform in active development
+- **Engineering interests:** Cloud computing, AI, system design, and scalable applications
+- **Open to:** .NET internships, junior developer opportunities, and collaborative software projects
 
 ## Featured work
 
@@ -42,11 +43,11 @@ I'm a final-year **BS Computer Science** student focused on building practical s
 
 **Backend:** C# · .NET · ASP.NET Core MVC · REST APIs  
 **Data:** SQL Server · ADO.NET  
-**Practices:** OOP · Layered Architecture · Unit Testing · Git & GitHub
+**Engineering:** OOP · Layered Architecture · Unit Testing · Git & GitHub
 
 ## Let's connect
 
-I'm open to connecting with developers, teams, and organizations working on useful software products.
+I'm interested in learning from experienced engineers, contributing to useful products, and growing as a .NET developer.
 
 - **GitHub:** [Hanzala-Imdad](https://github.com/Hanzala-Imdad)
 
