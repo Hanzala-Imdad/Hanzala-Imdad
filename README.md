@@ -33,7 +33,7 @@ I'm a final-year **BS Computer Science** student focused on building practical s
 
 | Project | What it demonstrates |
 |---|---|
-| [HallOS](https://github.com/Hanzala-Imdad) | Wedding venue management platform — currently in development |
+| **HallOS** | Wedding venue management platform — currently in development |
 | [PrestonSMS](https://github.com/Hanzala-Imdad/PrestonSMS) | C#, SQL Server, ADO.NET, and layered application structure |
 | [YuvaIntern ASP.NET Internship](https://github.com/Hanzala-Imdad/YuvaIntern-ASP.NET-Internship) | ASP.NET Core MVC, refactoring, automated testing, and deployment practice |
 | [Learning Journey](https://github.com/Hanzala-Imdad/Learning-Journey) | Hands-on C# fundamentals, OOP, collections, and LINQ |
