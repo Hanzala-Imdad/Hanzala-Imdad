@@ -6,7 +6,7 @@
 <div align="center">
 
 # Hanzala Imdad
-### .NET Software Engineer · C# Developer
+### .NET Software Engineer 
 
 **Turning ideas into reliable, scalable software.**
 
