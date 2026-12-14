@@ -1,60 +1,78 @@
-<!--
-  Hanzala Imdad | GitHub Profile
-  Focus: C#, .NET, ASP.NET Core, SQL Server
--->
+<!-- Hanzala Imdad | Developer Portfolio -->
 
 <div align="center">
 
 # Hanzala Imdad
-### Final-year BS Computer Science Student | Aspiring .NET Software Engineer
 
-**Building practical software with C# and the .NET ecosystem.**
+### Computer Science Student · .NET Developer
 
-[![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
-[![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://learn.microsoft.com/aspnet/core/)
-[![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hanzala-Imdad)
+I build practical software with **C#, .NET, and ASP.NET Core** — with a focus on backend engineering, clean code, and maintainable systems.
+
+<br/>
+
+<a href="https://github.com/Hanzala-Imdad">
+  <img src="https://img.shields.io/badge/GitHub-Hanzala--Imdad-181717?style=flat-square&logo=github" alt="GitHub"/>
+</a>
+<a href="https://dotnet.microsoft.com/">
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/>
+</a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/">
+  <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white" alt="C sharp"/>
+</a>
+<a href="https://learn.microsoft.com/en-us/aspnet/core/">
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
+</a>
+<a href="https://www.microsoft.com/en-us/sql-server">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+</a>
 
 </div>
 
 ---
 
-## About
+## About me
 
-I'm a final-year **BS Computer Science** student focused on backend and application development with **C#, .NET, and ASP.NET Core**. I enjoy translating requirements into maintainable software, understanding the engineering decisions behind a solution, and improving code through testing and continuous learning.
+I'm in the final year of my **BS in Computer Science**, developing my skills as a .NET software engineer. I enjoy turning real requirements into reliable applications and understanding the architecture, trade-offs, and engineering practices behind good software.
 
-- **Primary stack:** C#, .NET, ASP.NET Core, SQL Server
-- **Current focus:** Backend development, RESTful API design, and software architecture
-- **Flagship project:** HallOS — a wedding venue management platform in active development
-- **Engineering interests:** Cloud computing, AI, system design, and scalable applications
-- **Open to:** .NET internships, junior developer opportunities, and collaborative software projects
+- **Core stack:** C#, .NET, ASP.NET Core, SQL Server
+- **Areas of focus:** Backend development, REST APIs, data access, and software architecture
+- **Currently building:** HallOS, a wedding venue management platform
+- **Exploring next:** Cloud computing, AI, system design, and scalable application development
+- **Open to:** .NET internships, junior software engineering roles, and meaningful collaborations
 
-## Featured work
+## Selected projects
 
-| Project | What it demonstrates |
-|---|---|
-| **HallOS** | Wedding venue management platform — currently in development |
-| [PrestonSMS](https://github.com/Hanzala-Imdad/PrestonSMS) | C#, SQL Server, ADO.NET, and layered application structure |
-| [YuvaIntern ASP.NET Internship](https://github.com/Hanzala-Imdad/YuvaIntern-ASP.NET-Internship) | ASP.NET Core MVC, refactoring, automated testing, and deployment practice |
-| [Learning Journey](https://github.com/Hanzala-Imdad/Learning-Journey) | Hands-on C# fundamentals, OOP, collections, and LINQ |
+| Project | Overview |
+|:--|:--|
+| **HallOS** | A wedding venue management platform — active development in a private repository. |
+| [PrestonSMS](https://github.com/Hanzala-Imdad/PrestonSMS) | A student management project demonstrating C#, SQL Server, and application structure. |
+| [YuvaIntern ASP.NET Internship](https://github.com/Hanzala-Imdad/YuvaIntern-ASP.NET-Internship) | Practical ASP.NET development work completed during an internship. |
+| [Learning Journey](https://github.com/Hanzala-Imdad/Learning-Journey) | Hands-on practice with C#, programming fundamentals, and core concepts. |
 
-## Technology
+## Technologies
 
-**Backend:** C# · .NET · ASP.NET Core MVC · REST APIs  
-**Data:** SQL Server · ADO.NET  
-**Engineering:** OOP · Layered Architecture · Unit Testing · Git & GitHub
+**Languages & framework**  
+C# · .NET · ASP.NET Core · ASP.NET Core MVC
+
+**Database**  
+SQL Server · ADO.NET · Entity Framework Core
+
+**Engineering practices**  
+Object-Oriented Programming · Layered Architecture · REST API design · Unit Testing · Git
+
+## What matters to me
+
+- Writing code that is readable, testable, and maintainable.
+- Choosing architecture and tools based on the problem, not trends.
+- Learning continuously and applying concepts in real projects.
+- Building software that solves practical problems.
 
 ## Let's connect
 
-I'm interested in learning from experienced engineers, contributing to useful products, and growing as a .NET developer.
-
-- **GitHub:** [Hanzala-Imdad](https://github.com/Hanzala-Imdad)
-
----
+I'm always interested in connecting with developers, learning from experienced engineers, and contributing to useful software.
 
 <div align="center">
 
-*Build with purpose. Learn continuously. Improve every release.*
+**Build thoughtfully. Keep learning. Ship better software.**
 
 </div>
